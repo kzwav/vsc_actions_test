@@ -6,6 +6,8 @@ on:
 jobs:
   testy_warunku:
     runs-on: ubuntu-latest
+    outputs:
+      jadro: ${{ steps.jadro_kroku.outputs.KERNEL }}
     steps:
       - name: Wyświetl podstawowe informacje
         run: |
@@ -40,8 +42,7 @@ jobs:
 
   drugie_zadanie:
     runs-on: ubuntu-latest
-    outputs:
-      jadro: ${{ steps.jadro_kroku.outputs.KERNEL }}
+
     needs: testy_warunku
     if: always()
     steps:
