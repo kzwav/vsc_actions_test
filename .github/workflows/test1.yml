@@ -30,3 +30,14 @@ jobs:
 
       - name: Wyświetl listę plików po checkout
         run: ls -a
+     
+      - name: Setup Python
+        uses: actions/setup-python@v7.1.0
+        with:
+          # Version range or exact version of Python or PyPy to use, using SemVer's version range syntax. Reads from .python-version if unset.
+          python-version: # optional
+          # File containing the Python version to use. Example: .python-version
+          python-version-file: # optional
+
+      - name: Sprawdzamy wersję Python
+        run: python -V
