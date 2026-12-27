@@ -40,6 +40,8 @@ jobs:
 
   drugie_zadanie:
     runs-on: ubuntu-latest
+    outputs:
+      jadro: ${{ steps.jadro_kroku.outputs.KERNEL }}
     needs: testy_warunku
     if: always()
     steps:
