@@ -35,4 +35,4 @@ jobs:
           uname -a || systeminfo  # Pokazuje szczegóły systemu na Linux/Mac lub Windows
 
       - name: Uruchomienie testów  # Przykładowe uruchomienie testów - tu tylko echo z informacją
-        run: echo "Uruchamiam testy na Pythonie ${{ matrix.python-version }} na systemie ${{ matrix.os }}
+        run: echo "Uruchamiam testy na Pythonie ${{ matrix.python-version }} na systemie ${{ matrix.os }}""
