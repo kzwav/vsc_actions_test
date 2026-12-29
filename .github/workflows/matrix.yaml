@@ -4,7 +4,7 @@ on:
   push:
     branches:
       - main  # Przepływ uruchamiany przy dodaniu punktu kontrolnego na gałąź "main"
-
+#
 jobs:
   test:
     runs-on: ${{ matrix.os }}  # Uruchom zadanie na systemie zdefiniowanym w macierzy matrix
